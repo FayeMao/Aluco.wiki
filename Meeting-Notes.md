@@ -1,5 +1,3 @@
-# Meeting Notes
-
 ## Table of Contents
 
 - [Sept 23 - 3:00 PM](#sept-23---300-pm)
